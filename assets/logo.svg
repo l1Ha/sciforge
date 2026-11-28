@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <!-- 10% safe margin: all artwork inside [26, 230] -->
+  <!-- Outer rounded badge frame (high contrast on light & dark themes) -->
+  <rect x="28" y="28" width="200" height="200" rx="40" fill="#0F172A" stroke="#38BDF8" stroke-width="8"/>
+  <!-- Subtle grid lines representing numerical discretization -->
+  <line x1="56" y1="96" x2="200" y2="96" stroke="#334155" stroke-width="2" stroke-dasharray="4 4"/>
+  <line x1="56" y1="148" x2="200" y2="148" stroke="#334155" stroke-width="2" stroke-dasharray="4 4"/>
+  <!-- Potential energy curve (orange, Okabe-Ito) -->
+  <path d="M56 64 C 72 152, 98 176, 128 140 C 152 112, 174 122, 200 124" stroke="#F97316" stroke-width="6" stroke-linecap="round"/>
+  <!-- Coupled quantum wavepacket oscillation (cyan/sky) -->
+  <path d="M56 96 Q 74 96, 84 82 T 104 96 T 122 66 T 140 96 T 158 84 T 178 96 L 200 96" stroke="#38BDF8" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Verified manuscript / metrics bar + checkmark badge at bottom -->
+  <rect x="58" y="168" width="96" height="12" rx="6" fill="#E2E8F0"/>
+  <rect x="58" y="190" width="68" height="10" rx="5" fill="#94A3B8"/>
+  <circle cx="184" cy="182" r="22" fill="#10B981"/>
+  <path d="M173 182 L 181 190 L 196 174" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
